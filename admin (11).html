@@ -327,7 +327,7 @@ function enter(){$('#login').style.display='none';$('#adm').style.display='grid'
 if(sessionStorage.getItem('bh_admin'))enter();else $('#login').style.display='grid';
 window.addEventListener('storage',()=>{if($('#adm').style.display==='grid'&&!$('#dlg').open)render()});
 setInterval(()=>{if($('#adm').style.display==='grid'&&!$('#dlg').open&&document.activeElement.id!=='srch')render()},10000);
-</script> // Import the functions you need from the SDKs you need
+ // Import the functions you need from the SDKs you need
 import { initializeApp } from "firebase/app";
 // TODO: Add SDKs for Firebase products that you want to use
 // https://firebase.google.com/docs/web/setup#available-libraries
@@ -344,5 +344,6 @@ const firebaseConfig = {
 
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);
+</script> // 
 </body>
 </html>
