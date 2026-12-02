@@ -834,6 +834,22 @@ function submitTicket(){
   // order status auto-update
   setInterval(()=>{ if(me()&&curTab==='home') renderHome(); },15000);
 })();
-</script>
+</script>// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+const firebaseConfig = {
+  apiKey: "AIzaSyCXrPy-e07gzxXZZY-k1Xi8yDyxBKhFllw",
+  authDomain: "smm-panal-6c3f4.firebaseapp.com",
+  projectId: "smm-panal-6c3f4",
+  storageBucket: "smm-panal-6c3f4.firebasestorage.app",
+  messagingSenderId: "990630505115",
+  appId: "1:990630505115:web:3d11f36cad98816d3a343e"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
 </body>
 </html>
